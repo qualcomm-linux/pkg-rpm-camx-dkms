@@ -11,7 +11,7 @@
 %global camx_targets qcm6490 qcs9100 qcs615 x1e80100
 
 Name:           camx-dkms
-Version:        1.0.7
+Version:        1.0.13
 Release:        1%{?dist}
 Summary:        Qualcomm CamX camera kernel driver (DKMS source)
 
@@ -185,6 +185,9 @@ exit 0
 %{_includedir}/camx/
 
 %changelog
+* Sun Dec 20 2026 Goli Nageshwar <nagegoli@qti.qualcomm.com> - 1.0.13-1
+- Update CamX DKMS kernel driver sources to version 1.0.13.
+
 * Wed Oct 2026 Kripalsinh Rana <kripalsi@qti.qualcomm.com> - 1.0.7-1
 - Update CamX DKMS kernel driver sources to version 1.0.7
 
